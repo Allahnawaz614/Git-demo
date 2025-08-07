@@ -1,2 +1,2 @@
 # Git-demo
-First demo
+First demo.
